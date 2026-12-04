@@ -1,1 +1,1 @@
-﻿# Glottos_Agent-Public-
+# Glottos_Agent-Public-
